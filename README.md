@@ -1,6 +1,6 @@
 # QLDT — Hệ thống Quản lý và Đăng ký Lớp
 
-Dự án môn học **IT3180 (Nhóm 20)** xây dựng nền tảng web quản lý đào tạo, mở lớp, đăng ký lớp trực tuyến, theo dõi điểm danh – bảng điểm và thu học phí điện tử.
+Dự án môn học **IT3180 (Nhóm 22)** xây dựng nền tảng web quản lý đào tạo, mở lớp, đăng ký lớp trực tuyến, theo dõi điểm danh – bảng điểm và thu học phí điện tử.
 
 - **Giao diện (Frontend)**: React 19, TypeScript, Vite 6, Ant Design 5, TanStack Query 5
 - **Máy chủ nghiệp vụ (Backend)**: Python, FastAPI, SQLAlchemy 2, Alembic, ReportLab, OpenPyXL
